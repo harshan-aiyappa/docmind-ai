@@ -100,7 +100,7 @@ Understanding how a PDF becomes a conversational agent:
 
 **Harshan Aiyappa**  
 Senior Full-Stack Hybrid Engineer  
-[GitHub Profile](https://github.com/Kimosabey)
+[GitHub Profile](https://github.com/harshan-aiyappa)
 
 ---
 
